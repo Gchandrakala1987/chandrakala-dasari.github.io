@@ -1,6 +1,6 @@
 # Chandrakala Dasari – API Integration & Middleware Engineer
 
-🌐 **Live site:** https://<your-username>.github.io
+🌐 **Live site:** 🌐 https://chandrakala-dasari.github.io
 
 Personal portfolio website. I'm an integration engineer based in Berlin with 12+ years
 designing APIs and building .NET middleware that connects business platforms.
